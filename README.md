@@ -1,0 +1,51 @@
+# Jisnu Kartik
+
+**Computer Science Engineering Student**
+
+Learning through code. Building through practice.
+
+## About Me
+
+I am a Computer Science Engineering student exploring software development through academic projects and hands-on learning.
+
+My focus is on strengthening programming fundamentals, developing practical applications, and improving my technical skills.
+
+## Technical Toolkit
+
+| Category | Technologies |
+| --- | --- |
+| Web Development | HTML5, CSS3 |
+| Programming | JavaScript |
+| CSS Framework | Tailwind CSS |
+| Development Platform | GitHub |
+
+## Selected Projects
+
+### JKitchen
+
+An academic web development mini-project focused on building a responsive and interactive recipe-browsing website.
+
+- Responsive website layout
+- Dynamic recipe information
+- JavaScript-based navigation
+- Structured recipe data
+
+**Technologies:** HTML, CSS, JavaScript, Tailwind CSS
+
+**Status:** Academic prototype
+
+## Learning Focus
+
+- Web development
+- Programming fundamentals
+- Responsive interface design
+- Software development practices
+- Project organisation and documentation
+
+## Connect
+
+[GitHub](https://github.com/jisnukartik05)
+
+---
+
+Building my skills one project at a time.
