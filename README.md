@@ -34,6 +34,17 @@ An academic web development mini-project focused on building a responsive and in
 
 **Status:** Academic prototype
 
+### Motor Temperature & Speed Monitoring
+
+An academic C project that uses simulated temperature and RPM readings to detect unsafe conditions and trigger a simulated motor shutdown.
+
+- Uses POSIX threads to monitor readings and logs results for review.
+- Tested on Linux with normal and fault scenarios.
+
+**Technologies:** C, POSIX threads, Linux
+
+**Status:** Linux simulation. Not yet verified on QNX or physical hardware.
+
 ## Learning Focus
 
 - Web development
