@@ -21,6 +21,20 @@ My focus is on strengthening programming fundamentals, developing practical appl
 
 ## Selected Projects
 
+### Chrono Earth
+
+An interactive 3D globe for choosing a location and exploring AI-generated historical timelines.
+
+**Technologies:** Lovable, TypeScript, React, Three.js  
+**Status:** Unpublished prototype
+
+### Nexora AI
+
+A career dashboard prototype with PDF resume upload, text extraction, and upload history. Scores, skill gaps, and job matches are sample outputs, not personalized assessments.
+
+**Technologies:** Lovable, TypeScript, React, Supabase  
+**Status:** Unpublished prototype
+
 ### JKitchen
 
 An academic web development mini-project focused on building a responsive and interactive recipe-browsing website.
