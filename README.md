@@ -57,7 +57,7 @@ An academic C project that uses simulated temperature and RPM readings to detect
 
 **Technologies:** C, POSIX threads, Linux
 
-**Status:** Linux simulation. Not yet verified on QNX or physical hardware.
+**Status:** Completed and tested as a Linux simulation.
 
 ## Learning Focus
 
